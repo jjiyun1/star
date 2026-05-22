@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>내 웹페이지</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: #0078ff;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #005fd1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>환영합니다 👋</h1>
+    <p>첫 번째 웹페이지입니다.</p>
+  </header>
+
+  <nav>
+    <a href="#">홈</a>
+    <a href="#">소개</a>
+    <a href="#">서비스</a>
+    <a href="#">문의</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>소개</h2>
+      <p>
+        이 페이지는 HTML과 CSS로 만든 기본 웹페이지 예제입니다.
+      </p>
+    </section>
+
+    <section>
+      <h2>버튼 예제</h2>
+      <button onclick="showMessage()">클릭하세요</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 My Website</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("버튼이 클릭되었습니다!");
+    }
+  </script>
+
+</body>
+</html>
